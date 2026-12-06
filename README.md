@@ -1,7 +1,7 @@
-# AWS Three Tier Web Architecture Workshop
+# AWS Three Tier Web Architecture
 
 ## Description: 
-This workshop is a hands-on walk through of a three-tier web architecture in AWS. Were i created the necessary network, security, app, and database components and configurations in order to run this architecture in an available and scalable manner.
+This is a hands-on walk through of a three-tier web architecture in AWS. Were i created the necessary network, security, app, and database components and configurations in order to run this architecture in an available and scalable manner.
 
 ## Architecture Overview
 ![AWS Architecture](AWS-Achitecture.png)
@@ -73,4 +73,5 @@ In this architecture, a public-facing Application Load Balancer forwards client 
 - Delete VPC.
 - Delete RDS subnet group, RDS.
 
+## Note: Delete all resources to avoid un-necessary charges while using AWS Free Tier account.
 ---
