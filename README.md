@@ -73,5 +73,7 @@ In this architecture, a public-facing Application Load Balancer forwards client 
 - Delete VPC.
 - Delete RDS subnet group, RDS.
 
-## Note: Delete all resources to avoid un-necessary charges while using AWS Free Tier account.
+## Note1: Delete all resources to avoid un-necessary charges while using AWS Free Tier account.
+
+## Note2: You may consult the AWS documentation if the setup in this hands-on guide fails to work.
 ---
